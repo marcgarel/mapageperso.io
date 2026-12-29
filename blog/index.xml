@@ -9,8 +9,91 @@
 <link>https://marcgarel.github.io/mapageperso.io/blog/</link>
 <atom:link href="https://marcgarel.github.io/mapageperso.io/blog/index.xml" rel="self" type="application/rss+xml"/>
 <description></description>
-<generator>quarto-1.7.30</generator>
-<lastBuildDate>Mon, 27 Jul 2026 00:00:00 GMT</lastBuildDate>
+<generator>quarto-1.11.10</generator>
+<lastBuildDate>Sat, 17 Oct 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Article BCM Biology — disponible en open access</title>
+  <link>https://marcgarel.github.io/mapageperso.io/blog/posts/2026-10-17-open-access-BCM-Biology/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>You can download now the formatted article. It is in open access!</p>
+<p><a href="https://link.springer.com/article/10.1186/s12915-026-02677-6">Lien vers l’article</a></p>
+
+
+
+ ]]></description>
+  <category>article</category>
+  <category>open-access</category>
+  <guid>https://marcgarel.github.io/mapageperso.io/blog/posts/2026-10-17-open-access-BCM-Biology/</guid>
+  <pubDate>Sat, 17 Oct 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>4e édition de l’ANF MetaBiodiv à Fréjus</title>
+  <link>https://marcgarel.github.io/mapageperso.io/blog/posts/2026-10-12-ANF-MetaBiodiv/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>Du 28/09 au 02/10 s’est déroulé la 4ème édition de <strong>#ANF_MetaBiodiv</strong> à Fréjus. Durant cette nouvelle session, nous avons mis l’accent sur le séquençage de 3ème génération. Beau moment de partage ! Merci à tous les participants et tous les intervenants !</p>
+<p>Elsa-Marlène Mendes, Nicolas Henry, Charlotte Berthelier, Auguet Jean-Christophe, Lois Maignien, Fabrice Armougom</p>
+<p>CNRS, CNRS Provence et Corse, MARine Biodiversity Exploitation and Conservation (MARBEC), ABiMS, Mediterranean Institute of Oceanography (MIO), BEEP</p>
+
+
+
+ ]]></description>
+  <category>formation</category>
+  <category>métabarcoding</category>
+  <category>séquençage</category>
+  <guid>https://marcgarel.github.io/mapageperso.io/blog/posts/2026-10-12-ANF-MetaBiodiv/</guid>
+  <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Réunion d’étape ANR HOTDOG au MIO</title>
+  <link>https://marcgarel.github.io/mapageperso.io/blog/posts/2026-09-24-ANR-HOTDOG/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>Du 22 au 23 septembre 2026, le Mediterranean Institute of Oceanography (MIO) a accueilli la troisième réunion d’étape de l’<strong>ANR HOTDOG</strong> (PI Samuel MARRE) qui regroupe trois laboratoires : l’ICMCB (Bordeaux), le <strong>BEEP</strong> (Brest) et <strong>MIO</strong> (Marseille). Ces journées ont été riches en restitution de résultats et de propositions de valorisation.</p>
+<p>CNRS, ANR (Agence nationale de la recherche), Aix-Marseille Université, ICMCB</p>
+
+
+
+ ]]></description>
+  <category>projet</category>
+  <category>ANR</category>
+  <category>réunion</category>
+  <guid>https://marcgarel.github.io/mapageperso.io/blog/posts/2026-09-24-ANR-HOTDOG/</guid>
+  <pubDate>Thu, 24 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Nouvelle page personnelle</title>
+  <link>https://marcgarel.github.io/mapageperso.io/blog/posts/2026-09-02-nouvelle-page-perso/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>Voici le lien vers ma nouvelle page perso pour vous présenter mon travail. N’hésitez pas si vous avez des questions.</p>
+<p><a href="https://mapagepeso.fr" class="uri">https://mapagepeso.fr</a></p>
+
+
+
+ ]]></description>
+  <category>site-web</category>
+  <category>personnel</category>
+  <guid>https://marcgarel.github.io/mapageperso.io/blog/posts/2026-09-02-nouvelle-page-perso/</guid>
+  <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Publicatio dans Molecular Microbiology</title>
   <link>https://marcgarel.github.io/mapageperso.io/blog/posts/2026-07-27-article-molecular-microbiology/</link>
@@ -93,8 +176,8 @@ Encore merci au COPIL pour cette opportunité.<br>
  ]]></description>
   <category>Congress</category>
   <guid>https://marcgarel.github.io/mapageperso.io/blog/posts/2026-02-23-OSM_2026/</guid>
-  <pubDate>Mon, 23 Feb 2026 01:00:00 GMT</pubDate>
-  <media:content url="https://marcgarel.github.io/mapageperso.io/blog/posts/2026-02-23-OSM_2026/image.jpg" medium="image" type="image/jpeg"/>
+  <pubDate>Mon, 23 Feb 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://marcgarel.github.io/mapageperso.io/blog/posts/2026-02-23-OSM_2026/image.jpg" medium="image" type="image/jpeg" height="192" width="144"/>
 </item>
 <item>
   <title>Particpation à l’OSM 2026</title>
@@ -115,7 +198,7 @@ Encore merci au COPIL pour cette opportunité.<br>
  ]]></description>
   <category>Publication</category>
   <guid>https://marcgarel.github.io/mapageperso.io/blog/posts/2026-01-08-APERO-publication/</guid>
-  <pubDate>Thu, 08 Jan 2026 01:00:00 GMT</pubDate>
+  <pubDate>Thu, 08 Jan 2026 00:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

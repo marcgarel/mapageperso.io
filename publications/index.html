@@ -2,17 +2,23 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.30">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Publications – Marc Garel</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -34,18 +40,19 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-662ae1889177880cb371f83234c0a158.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-e2182856f2c32102dd26b05a5ef16cb5.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-662ae1889177880cb371f83234c0a158.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-1ade7394336d1331d49f32fb095297b4.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-382df9adf107fe6668702790303c0090.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-1ade7394336d1331d49f32fb095297b4.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-90ee96a17764a76d4fcf3f331faa145e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-2fbcc7362a12b50d6c1f380ea23cf028.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-90ee96a17764a76d4fcf3f331faa145e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-93de2e3f1871abe2f3cb98ce4000fea1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-cde38269d7e6924453a24df2ba2befc2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-93de2e3f1871abe2f3cb98ce4000fea1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -95,16 +102,10 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -117,7 +118,7 @@ const typesetMath = (el) => {
     var macros = [];
     for (var i = 0; i < mathElements.length; i++) {
       var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN") {
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
         window.katex.render(texText.data, mathElements[i], {
           displayMode: mathElements[i].classList.contains('display'),
           throwOnError: false,
@@ -136,7 +137,7 @@ window.Quarto = {
 <link rel="stylesheet" href="../css/styles.css">
 </head>
 
-<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -159,6 +160,7 @@ window.Quarto = {
       for (let i=0; i < toggles.length; i++) {
         const toggle = toggles[i];
         if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
           if (alternate) {
             toggle.classList.add("alternate");
           } else {
@@ -188,13 +190,19 @@ window.Quarto = {
       manageTransitions('#quarto-margin-sidebar .nav-link', true);
       // Switch the toggles
       setColorSchemeToggle(alternate)
-      // Hack to workaround the fact that safari doesn't
-      // properly recolor the scrollbar when toggling (#1455)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
       if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
         manageTransitions("body", false);
-        window.scrollTo(0, 1);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
         setTimeout(() => {
-          window.scrollTo(0, 0);
+          window.scrollTo(0, scrollY);
           manageTransitions("body", true);
         }, 40);
       }
@@ -288,6 +296,7 @@ window.Quarto = {
       // Read the current dark / light value
       let toAlternate = !hasAlternateSentinel();
       toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
       setStyleSentinel(toAlternate);
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
@@ -302,15 +311,14 @@ window.Quarto = {
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">Marc Garel</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -355,8 +363,9 @@ window.Quarto = {
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -368,7 +377,7 @@ window.Quarto = {
         
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 
 <header id="title-block-header" class="quarto-title-block default">
@@ -390,7 +399,7 @@ window.Quarto = {
 </header>
 
 
-<p>Retrouvez ci-dessous quelques une de mes publications scientifiques. Vous pouvez également télécharger mon fichier <a href="references.bib">BibTeX</a> dans lequel vous retouverez l’ensemble de mes publications.</p>
+<p>Retrouvez ci-dessous une sélection de mes publications scientifiques. Vous pouvez également télécharger mon fichier <a href="references.bib">BibTeX</a> dans lequel vous retrouverez l’ensemble de mes publications.</p>
 <div id="listing-sample-listings" class="quarto-listing quarto-listing-container-table">
 <div class="listing-actions-group">
    <div class="input-group input-group-sm quarto-listing-sort">
@@ -448,7 +457,26 @@ window.Quarto = {
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-listing-title-sort="Bacterial Composition of the Microbiome of Mesopelagic Fishes from the Northeast Atlantic">
+<tr data-index="0" data-listing-title-sort="Protocol to Measure Oxygen Consumption Rates of Mesozooplankton under Simulated In Situ Hydrostatic Pressure">
+<td>
+<span class="listing-year">2027</span>
+</td>
+<td>
+<span class="listing-title">Protocol to Measure Oxygen Consumption Rates of Mesozooplankton under Simulated In Situ Hydrostatic Pressure</span>
+</td>
+<td>
+<span class="listing-author">Jacob, É.M.A., Garel, M., Nerini, D., Couteyen Carpaye, M., Moreau, M., Feuerstein, J.-M. et al.</span>
+</td>
+<td>
+<span class="listing-journal">STAR Protocols</span>
+</td>
+<td>
+<span class="listing-type">Article</span>
+</td>
+
+</tr>
+
+<tr data-index="1" data-listing-title-sort="Bacterial Composition of the Microbiome of Mesopelagic Fishes from the Northeast Atlantic">
 <td>
 <span class="listing-year">2026</span>
 </td>
@@ -456,7 +484,7 @@ window.Quarto = {
 <span class="listing-title">Bacterial Composition of the Microbiome of Mesopelagic Fishes from the Northeast Atlantic</span>
 </td>
 <td>
-<span class="listing-author">Le Cam Ligier, Capucine and Garel, Marc and Thibault, Hélène and Guasco, Sophie and Tamburini, Christian and Ménard, Frédéric and Cherel, Yves and Casalot, Laurie and Martini, Séverine}</span>
+<span class="listing-author">Le Cam Ligier, C., Garel, M., Thibault, H., Guasco, S., Tamburini, C., Ménard, F., Cherel, Y., Casalot, L. and Martini, S.</span>
 </td>
 <td>
 <span class="listing-journal">BMC Biology</span>
@@ -467,7 +495,83 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="1" data-listing-title-sort="Contrasting Degradation Rates of Natural Dissolved Organic Carbon by Deep-Sea Prokaryotes under Stratified Water Masses and Deep-Water Convection Conditions in the NW Mediterranean Sea">
+<tr data-index="2" data-listing-title-sort="A Spontaneous Mutation in tfoX Impairs Bioluminescence in Photobacterium kishitanii ANT-2200">
+<td>
+<span class="listing-year">2026</span>
+</td>
+<td>
+<span class="listing-title">A Spontaneous Mutation in tfoX Impairs Bioluminescence in Photobacterium kishitanii ANT-2200</span>
+</td>
+<td>
+<span class="listing-author">Le Cam Ligier, C., Simon, G., Berthelier, C., Valette, C., Lefeuvre, E., Garel, M. and Casalot, L.</span>
+</td>
+<td>
+<span class="listing-journal">Molecular Microbiology</span>
+</td>
+<td>
+<span class="listing-type">Article</span>
+</td>
+
+</tr>
+
+<tr data-index="3" data-listing-title-sort="Distinct Contributions of Suspended and Sinking Prokaryotes to Mesopelagic Carbon Budget">
+<td>
+<span class="listing-year">2026</span>
+</td>
+<td>
+<span class="listing-title">Distinct Contributions of Suspended and Sinking Prokaryotes to Mesopelagic Carbon Budget</span>
+</td>
+<td>
+<span class="listing-author">Le Coq, P., Christaki, U., Van Wambeke, F., Chevillon, E., Zakardjian, B., Garel, M. et al.</span>
+</td>
+<td>
+<span class="listing-journal">Nature Geoscience</span>
+</td>
+<td>
+<span class="listing-type">Article</span>
+</td>
+
+</tr>
+
+<tr data-index="4" data-listing-title-sort="Aging of Tire Particles in Deep-Sea Conditions: Interactions between Hydrostatic Pressure, Prokaryotic Growth and Chemical Leaching">
+<td>
+<span class="listing-year">2025</span>
+</td>
+<td>
+<span class="listing-title">Aging of Tire Particles in Deep-Sea Conditions: Interactions between Hydrostatic Pressure, Prokaryotic Growth and Chemical Leaching</span>
+</td>
+<td>
+<span class="listing-author">Schmidt, N., Foscari Widmann Rezzonico, A., Herzke, D., Garel, M., Tamburini, C., Seiwert, B. et al.</span>
+</td>
+<td>
+<span class="listing-journal">Environmental Science &amp; Technology</span>
+</td>
+<td>
+<span class="listing-type">Article</span>
+</td>
+
+</tr>
+
+<tr data-index="5" data-listing-title-sort="A Novel Method to Sample Individual Marine Snow Particles for Downstream Molecular Analyses">
+<td>
+<span class="listing-year">2024</span>
+</td>
+<td>
+<span class="listing-title">A Novel Method to Sample Individual Marine Snow Particles for Downstream Molecular Analyses</span>
+</td>
+<td>
+<span class="listing-author">Baumas, C., Ababou, F.-E., Garel, M., Bizic, M., Ionescu, D., Puzenat, A. et al.</span>
+</td>
+<td>
+<span class="listing-journal">Limnology and Oceanography Methods</span>
+</td>
+<td>
+<span class="listing-type">Article</span>
+</td>
+
+</tr>
+
+<tr data-index="6" data-listing-title-sort="Contrasting Degradation Rates of Natural Dissolved Organic Carbon by Deep-Sea Prokaryotes under Stratified Water Masses and Deep-Water Convection Conditions in the NW Mediterranean Sea">
 <td>
 <span class="listing-year">2021</span>
 </td>
@@ -475,10 +579,86 @@ window.Quarto = {
 <span class="listing-title">Contrasting Degradation Rates of Natural Dissolved Organic Carbon by Deep-Sea Prokaryotes under Stratified Water Masses and Deep-Water Convection Conditions in the NW Mediterranean Sea</span>
 </td>
 <td>
-<span class="listing-author">Garel, Marc and Panagiotopoulos, Christos and Boutrif, Mehdi and Repeta, Daniel and Sempéré, Richard and Santinelli, Chiara and Charrière, Bruno and Nerini, David and Poggiale, Jean-Christophe and Tamburini, Christian,</span>
+<span class="listing-author">Garel, M., Panagiotopoulos, C., Boutrif, M., Repeta, D., Sempéré, R., Santinelli, C., Charrière, B., Nerini, D., Poggiale, J.-C. and Tamburini, C.</span>
 </td>
 <td>
 <span class="listing-journal">Marine Chemistry</span>
+</td>
+<td>
+<span class="listing-type">Article</span>
+</td>
+
+</tr>
+
+<tr data-index="7" data-listing-title-sort="Hydrothermal Plumes as Hotspots for Deep-Ocean Heterotrophic Microbial Biomass Production">
+<td>
+<span class="listing-year">2021</span>
+</td>
+<td>
+<span class="listing-title">Hydrothermal Plumes as Hotspots for Deep-Ocean Heterotrophic Microbial Biomass Production</span>
+</td>
+<td>
+<span class="listing-author">Cathalot, C., Roussel, E.G., Perhirin, A., Creff, V., Donval, J.-P., Guyader, V. et al.</span>
+</td>
+<td>
+<span class="listing-journal">Nature Communications</span>
+</td>
+<td>
+<span class="listing-type">Article</span>
+</td>
+
+</tr>
+
+<tr data-index="8" data-listing-title-sort="Mesopelagic Microbial Carbon Production Correlates with Diversity across Different Marine Particle Fractions">
+<td>
+<span class="listing-year">2021</span>
+</td>
+<td>
+<span class="listing-title">Mesopelagic Microbial Carbon Production Correlates with Diversity across Different Marine Particle Fractions</span>
+</td>
+<td>
+<span class="listing-author">Baumas, C.M.J., Le Moigne, F.A.C., Garel, M., Bhairy, N., Guasco, S., Riou, V., Armougom, F., Grossart, H.-P. and Tamburini, C.</span>
+</td>
+<td>
+<span class="listing-journal">The ISME Journal</span>
+</td>
+<td>
+<span class="listing-type">Article</span>
+</td>
+
+</tr>
+
+<tr data-index="9" data-listing-title-sort="Increasing Hydrostatic Pressure Impacts the Prokaryotic Diversity during Emiliania huxleyi Aggregates Degradation">
+<td>
+<span class="listing-year">2021</span>
+</td>
+<td>
+<span class="listing-title">Increasing Hydrostatic Pressure Impacts the Prokaryotic Diversity during Emiliania huxleyi Aggregates Degradation</span>
+</td>
+<td>
+<span class="listing-author">Tamburini, C., Garel, M., Barani, A., Boeuf, D., Bonin, P., Bhairy, N. et al.</span>
+</td>
+<td>
+<span class="listing-journal">Water</span>
+</td>
+<td>
+<span class="listing-type">Article</span>
+</td>
+
+</tr>
+
+<tr data-index="10" data-listing-title-sort="Pressure-Retaining Sampler and High-Pressure Systems to Study Deep-Sea Microbes Under In Situ Conditions">
+<td>
+<span class="listing-year">2019</span>
+</td>
+<td>
+<span class="listing-title">Pressure-Retaining Sampler and High-Pressure Systems to Study Deep-Sea Microbes Under In Situ Conditions</span>
+</td>
+<td>
+<span class="listing-author">Garel, M., Bonin, P., Martini, S., Guasco, S., Roumagnac, M., Bhairy, N., Armougom, F. and Tamburini, C.</span>
+</td>
+<td>
+<span class="listing-journal">Frontiers in Microbiology</span>
 </td>
 <td>
 <span class="listing-type">Article</span>
@@ -499,15 +679,50 @@ window.Quarto = {
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const a = window.document.createElement('a');
-      a.classList.add('top-right');
-      a.classList.add('quarto-color-scheme-toggle');
-      a.href = "";
-      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
-      a.appendChild(i);
-      window.document.body.appendChild(a);
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
@@ -559,13 +774,14 @@ window.Quarto = {
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy
@@ -585,7 +801,8 @@ window.Quarto = {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -594,8 +811,69 @@ window.Quarto = {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -609,6 +887,7 @@ window.Quarto = {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -771,44 +1050,54 @@ window.Quarto = {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -906,6 +1195,9 @@ window.Quarto = {
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">

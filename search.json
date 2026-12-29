@@ -1,24 +1,10 @@
 [
   {
-    "objectID": "recherche.html",
-    "href": "recherche.html",
-    "title": "Mes Recherches",
+    "objectID": "portfolio/projects/HOTDOG/index.html",
+    "href": "portfolio/projects/HOTDOG/index.html",
+    "title": "HOTDOG",
     "section": "",
-    "text": "Mes recherches se concentrent sur l’interface entre la microbiologie marine et l’ingénierie environnementale. J’étudie comment les microorganismes s’adaptent aux environnements extrêmes (i.e pression hydrostatique) à différentes écahelles. Cette matrice présente les différentes approches que j’utilise avec des exemples d’application."
-  },
-  {
-    "objectID": "recherche.html#axes-de-recherche",
-    "href": "recherche.html#axes-de-recherche",
-    "title": "Mes Recherches",
-    "section": "Axes de Recherche",
-    "text": "Axes de Recherche\n\n1. Adaptation aux conditions de haute pression (Piezophilie)\nÉtude de l’effet de la pression hydrostatique des microorganismes aux environnements à haute pression, notamment dans les zones bathypélagiques.- Outils : culture en laboratoire à haute pression, bioréacteurs HP/HT, bioréacteurs en saphir, respiration microbienne, mesure de production de biomasse, activtées ectoenzymatiques.\n\n\n2. Instrumentation Océanographique\nDéveloppement d’instruments pour la collecte et la mesure d’activités métaboliques dans les conditions in situ de pression et température.\n\n\n3. Diversité des microorganismes extrêmophile\nEtude a de la diversité des microorganismes issus des zones méso- et bathypélagique. Par ailleurs, j’étudie la biodiversité des microorganismes thermophiles provenant des sources hydrothermales.- Outils : métabarcoding (16S rRNA shortreads et longreads), culture en laboratoire, abondance microbienne (DAPI, FISH, CARD-FISH, microscope à épifluoresence)."
-  },
-  {
-    "objectID": "recherche.html#collaborations-financées",
-    "href": "recherche.html#collaborations-financées",
-    "title": "Mes Recherches",
-    "section": "Collaborations Financées",
-    "text": "Collaborations Financées\n\nHOTDOG (ANR, 2023-2027) ; APERO(ANR, 2022-2026) ; BIOBLUE (AMIDEX, 2025-2027)\nOCEAN ICU( European project, 2022-2027) : OceanICU is a Horizon Europe project aiming to produce new data, information and understanding on the role of the Ocean in the global carbon cycle.\nIIT (CNRS, 2025-2026) PI : Développement instrumentales pour la collecte et la mesure d’activités métabolique dans les conditions in situ de pression et température. Ce projet est cofinancé par le l’INSU , l’ICMCB et le défi MIO.\nANF MetaBiodiv (CNRS-INSU, 2022-2026) : Exploration de la Diversité Taxonomique des Ecosystèmes par Metabarcoding Caractériser la biodiversité environnementale afin d’étudier l’impact du changement global sur les milieux et de l’anthropisation de la planète. Ces enjeux nécessitent l’acquisition de connaissances sur la biodiversité pour répondre aux grands défis planétaires (e.g. modéliser, anticiper, prévenir les catastrophes écologiques), aux objectifs de développement durable, et contribuer aux grandes transitions de la société dans un contexte de changement climatique."
+    "text": "HOTDOG (ANR, 2023-2027) : L’objectif du projet HOT DOG concerne l’acquisition de connaissances fondamentales sur la biodiversité procaryotique et la dynamique des écosystèmes hydrothermaux. Ceci sera réalisé grâce à des approches couplées sur site et au laboratoire impliquant la microbiologie haute pression, l’échantillonnage environnemental, l’instrumentation miniaturisée pressurisée à criblage rapide, des outils transparents avancés pour la caractérisation in situ, des plateformes de bioréacteurs et la modélisation numérique.\n\n\nMéthodologie\n\nBouteille haute pression\nCulture monospécifique\nTube saphir haute pression\nCroissance vs production de methane\n\n\n\nRésultats\nEn cours d’aquistion"
   },
   {
     "objectID": "portfolio/projects/BIOBLUE/index.html",
@@ -28,13 +14,6 @@
     "text": "L’hydrogène est identifié comme un vecteur énergétique clé pour remplacer les combustibles fossiles, à condition que sa production soit elle-même décarbonée. La voie microbiologique — utilisant des micro-organismes et de la biomasse — offre cette possibilité via le biohydrogène.\nLe projet se concentre sur le couplage de deux approches jugées particulièrement prometteuses : la fermentation obscure (dark fermentation) et l’électrolyse microbienne (bio-électrochimie). Ces procédés seront explorés dans des conditions extrêmes : thermophilie, halophilie, acidophilie et haute pression.\nL’objectif est de fournir des bases techniques pour une production de biohydrogène applicable à l’échelle domestique ou industrielle. Le projet s’inscrit dans une collaboration franco-tunisienne (LMI BIOTEC H2) entre l’ISSBAT (Université de Tunis El Manar) et le MIO (Aix-Marseille Université), et inclut des volets de formation en bioinformatique et bioprocédés.\n\nMéthodologie\n\nUtilisation de Peek pour le corps du capteur.\nTests en chambre hyperbare.\n\n\n\nRésultats\nNavigation réussie à 4500m de profondeur sans dérive du signal."
   },
   {
-    "objectID": "portfolio/projects/HOTDOG/index.html",
-    "href": "portfolio/projects/HOTDOG/index.html",
-    "title": "HOTDOG",
-    "section": "",
-    "text": "HOTDOG (ANR, 2023-2027) : L’objectif du projet HOT DOG concerne l’acquisition de connaissances fondamentales sur la biodiversité procaryotique et la dynamique des écosystèmes hydrothermaux. Ceci sera réalisé grâce à des approches couplées sur site et au laboratoire impliquant la microbiologie haute pression, l’échantillonnage environnemental, l’instrumentation miniaturisée pressurisée à criblage rapide, des outils transparents avancés pour la caractérisation in situ, des plateformes de bioréacteurs et la modélisation numérique.\n\n\nMéthodologie\n\nBouteille haute pression\nCulture monospécifique\nTube saphir haute pression\nCroissance vs production de methane\n\n\n\nRésultats\nEn cours d’aquistion"
-  },
-  {
     "objectID": "portfolio/projects/APERO/index.html",
     "href": "portfolio/projects/APERO/index.html",
     "title": "APERO",
@@ -42,60 +21,25 @@
     "text": "APERO(ANR, 2022-2026): APERO proposes to take a new step towards the mechanistic understanding of the Biological Carbon Pump, from organic carbon production at the ocean surface, to its export and remineralization in the water column,focusing on the dark ocean. It is mostly based on a multi-disciplinary cruise in the NE Atlantic Ocean, with twovessels, which took place in June/July 2023.\n\nMéthodologie\n\nHigh Pressure Sampler Unit\nSimulation Sinking Particle\nSediment trap\nActivité métaboliques microbienne\n\n\n\nRésultats"
   },
   {
-    "objectID": "blog/index.html",
-    "href": "blog/index.html",
-    "title": "Blog & Veille Scientifique",
+    "objectID": "recherche.html",
+    "href": "recherche.html",
+    "title": "Mes Recherches",
     "section": "",
-    "text": "Publicatio dans Molecular Microbiology\n\n\n\nCongress\n\n\n\n\n\n\n\n\n\nJul 27, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nPublication arcicle dans BCM Biology\n\n\n\nocéanographie\n\nexpédition\n\narticle\n\n\n\n\n\n\n\n\n\nJul 13, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nParticipation au forum HP\n\n\n\nCongress\n\n\n\n\n\n\n\n\n\nJun 19, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nParticpation à l’OSM 2026\n\n\n\nCongress\n\n\n\n\n\n\n\n\n\nFeb 23, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nParticpation à l’OSM 2026\n\n\n\nPublication\n\n\n\n\n\n\n\n\n\nJan 8, 2026\n\n\n\n\n\nNo matching items"
+    "text": "Mes recherches se concentrent sur l’interface entre la microbiologie marine et l’ingénierie environnementale. J’étudie comment les microorganismes s’adaptent aux environnements extrêmes (i.e pression hydrostatique) à différentes échelles. Cette matrice présente les différentes approches que j’utilise avec des exemples d’application."
   },
   {
-    "objectID": "blog/posts/2026-06-19-forum-HP/index.html",
-    "href": "blog/posts/2026-06-19-forum-HP/index.html",
-    "title": "Participation au forum HP",
-    "section": "",
-    "text": "Aujourd’hui, je présentais mon talk sur la compensation de pression lors du 15eme #ForumHP organisé par Réseau de Technologie des Hautes Pressions (RHP) – CNRS .\nC’est un travail réalisé en collaboration avec ICMCB (Samuel MARRE et Anaïs Cario ) et la #DTINSU\nEncore merci au COPIL pour cette opportunité.\n\nCNRS , Mediterranean Institute of Oceanography MIO"
+    "objectID": "recherche.html#axes-de-recherche",
+    "href": "recherche.html#axes-de-recherche",
+    "title": "Mes Recherches",
+    "section": "Axes de Recherche",
+    "text": "Axes de Recherche\n\n1. Adaptation aux conditions de haute pression (Piezophilie)\nÉtude de l’effet de la pression hydrostatique sur les microorganismes des environnements à haute pression, notamment dans les zones méso- et bathypélagiques. Outils : culture en laboratoire à haute pression, bioréacteurs HP/HT, bioréacteurs en saphir, respiration microbienne, mesure de production de biomasse, activités ectoenzymatiques.\n\n\n2. Instrumentation Océanographique\nDéveloppement d’instruments pour la collecte et la mesure d’activités métaboliques dans les conditions in situ de pression et température (HPSU — High Pressure Sampler Unit, chémostat HP/HT).\n\n\n3. Diversité des microorganismes extrêmophiles\nÉtude de la diversité des microorganismes issus des zones méso- et bathypélagique, ainsi que des microorganismes thermophiles provenant des sources hydrothermales. Outils : métabarcoding (16S rRNA shortreads et longreads), culture en laboratoire, abondance microbienne (DAPI, FISH, CARD-FISH, microscope à épifluorescence)."
   },
   {
-    "objectID": "blog/posts/2026-07-27-article-molecular-microbiology/index.html",
-    "href": "blog/posts/2026-07-27-article-molecular-microbiology/index.html",
-    "title": "Publicatio dans Molecular Microbiology",
-    "section": "",
-    "text": "The second article from Capucine LE CAM LIGIER is now out https://lnkd.in/ebeS8-yC. This a team work with Gwenola SIMON, #CorinneVallette Charlotte Berthelier Elisa Lefeuvre. Don’t hesitate to read it. Laurie Casalot and me are very proud. This a big second part of her phD thesis\nMediterranean Institute of Oceanography MIO IRD CNRS Aix-Marseille Université Station Biologique de Roscoff\nhttps://onlinelibrary.wiley.com/doi/10.1111/mmi.70104"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Marc Garel (PhD)",
-    "section": "",
-    "text": "Bienvenue sur mon site personnel. Je suis Marc Garel, ingénieur de recherche au CNRS spécialisé en instrumentation et écologie microbienne. Mon travail se concentre sur l’étude des processus microbiens dans les environnements marins (zone mésopélagique et bathypélagique) et des sources hydrotermales terrestres/marine, en utilisant des technologies origniales pour comprendre leur rôle dans les cycles biogéochimiques, les interactions microbiennes et leur biodiversitté.\n\nDomaines d’expertise\n\nEcologie Microbienne : Diversité microbienne, analyse moléculaire et activités métaboliques\nInstrumentation : Technologie Haute pression / simulation de conditions environnemetales.\nTravail de terrain : Campagne océanographique (&gt; 250jrs) ; source hydrothermale terrestre\nBioinformatique : Analyse métabarcofing (technologie : MisSeq Ilumina séquençage pair-end, PaCBio, ONT) pour l’étude de la diversité des écosystèmes marins.\nManagement de projets : voir Portolio\n\nN’hésitez pas à explorer mes travaux de recherche ou à lire mes derniers articles sur le blog."
-  },
-  {
-    "objectID": "publications/index.html",
-    "href": "publications/index.html",
-    "title": "Publications",
-    "section": "",
-    "text": "Retrouvez ci-dessous quelques une de mes publications scientifiques. Vous pouvez également télécharger mon fichier BibTeX dans lequel vous retouverez l’ensemble de mes publications.\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Titre\n      \n      \n        Auteurs\n      \n      \n        Année\n      \n      \n        Revue\n      \n      \n        Type\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nAnnée\n\n\n\nTitre\n\n\n\nAuteurs\n\n\n\nRevue\n\n\n\nType\n\n\n\n\n\n\n\n\n2026\n\n\nBacterial Composition of the Microbiome of Mesopelagic Fishes from the Northeast Atlantic\n\n\nLe Cam Ligier, Capucine and Garel, Marc and Thibault, Hélène and Guasco, Sophie and Tamburini, Christian and Ménard, Frédéric and Cherel, Yves and Casalot, Laurie and Martini, Séverine}\n\n\nBMC Biology\n\n\nArticle\n\n\n\n\n\n\n2021\n\n\nContrasting Degradation Rates of Natural Dissolved Organic Carbon by Deep-Sea Prokaryotes under Stratified Water Masses and Deep-Water Convection Conditions in the NW Mediterranean Sea\n\n\nGarel, Marc and Panagiotopoulos, Christos and Boutrif, Mehdi and Repeta, Daniel and Sempéré, Richard and Santinelli, Chiara and Charrière, Bruno and Nerini, David and Poggiale, Jean-Christophe and Tamburini, Christian,\n\n\nMarine Chemistry\n\n\nArticle\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "blog/posts/2026-02-23-OSM_2026/index.html",
-    "href": "blog/posts/2026-02-23-OSM_2026/index.html",
-    "title": "Particpation à l’OSM 2026",
-    "section": "",
-    "text": "Yesterday, I presented my poster about a review on pressure compensation for deep see sampling in #OSM2026 international congress at Glasgow #APERO, #HOTDOG, CNRS , ICMCB, #CNRSTerre_et_Univers"
-  },
-  {
-    "objectID": "blog/posts/2026-07-13-article-BCM-Biology/index.html",
-    "href": "blog/posts/2026-07-13-article-BCM-Biology/index.html",
-    "title": "Publication arcicle dans BCM Biology",
-    "section": "",
-    "text": "I am very proud to announce the publication of the first article by Capucine LE CAM LIGIER the doctoral student we are supervising together with Laurie Casalot. Very nice Job!!! #ANR_APERO CNRS ANR (Agence nationale de la recherche) https://lnkd.in/eTkcMdUu\nhttps://link.springer.com/article/10.1186/s12915-026-02677-6"
-  },
-  {
-    "objectID": "blog/posts/2026-01-08-APERO-publication/index.html",
-    "href": "blog/posts/2026-01-08-APERO-publication/index.html",
-    "title": "Particpation à l’OSM 2026",
-    "section": "",
-    "text": "Parution dans Nature Geoscience de notre dernier article au sujet de l’ANR #APERO.\nCette article a été écrit par P. Le Coq, étudiante de thèse au laboratoire.\nhttps://www-nature-com.insu.bib.cnrs.fr/articles/s41561-025-01888-w\nhttps://communities.springernature.com/posts/distinct-contributions-of-suspended-and-sinking-prokaryotes-to-mesopelagic-carbon-budget"
+    "objectID": "recherche.html#collaborations-financées",
+    "href": "recherche.html#collaborations-financées",
+    "title": "Mes Recherches",
+    "section": "Collaborations Financées",
+    "text": "Collaborations Financées\n\nHOTDOG (ANR, 2023-2027) — WP Leader : Caractérisation des microorganismes sous conditions HP/HT\nAPERO (ANR, 2022-2026) — Responsable des expériences haute pression, développement du chémostat HP\nBIOBLUE (AMIDEX, 2025-2027) — WP Leader : Bioréacteur HP/HT pour l’étude du métabolisme et régulation du pH sous pression ; Co-PI d’une école d’été sur la biodiversité microbienne des sources hydrothermales en Tunisie\nOCEAN ICU (European Project, 2022-2027) — Production de données sur le rôle de l’Océan dans le cycle global du carbone\nIIT HPSU2.0 (CNRS, 2025-2026) PI — Développement instrumental pour la collecte et la mesure d’activités métaboliques in situ : nouvelle génération du préleveur haute pression à régulation active. Cofinancé par l’INSU, l’ICMCB et le défi MIO\nANF MetaBiodiv (CNRS-INSU, 2022-2026) PI — Formation nationale à l’exploration de la diversité taxonomique des écosystèmes par métabarcoding"
   },
   {
     "objectID": "CONTRIBUTING.html",
@@ -126,11 +70,95 @@
     "text": "Modifiez le fichier publications/index.qmd pour ajouter l’entrée dans le listing YAML.\nAjoutez également l’entrée dans publications/references.bib pour permettre l’export par les pairs."
   },
   {
-    "objectID": "portfolio/projects/ITT/index.html",
-    "href": "portfolio/projects/ITT/index.html",
-    "title": "ITT",
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "Blog & Veille Scientifique",
     "section": "",
-    "text": "Développement instrumentales pour la collecte et la mesure d’activités métabolique dans les conditions in situ de pression et température. Ce projet d’une durée de 2ans a été cofinancé par l’INSU, ICMCB et le défi MIO. Ce projet est une collaboration entre le MIO, l’ICMCB et la DT INSU."
+    "text": "Article BCM Biology — disponible en open access\n\n\n\narticle\n\nopen-access\n\n\n\n\n\n\n\n\n\n\n\nOct 17, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n4e édition de l’ANF MetaBiodiv à Fréjus\n\n\n\nformation\n\nmétabarcoding\n\nséquençage\n\n\n\n\n\n\n\n\n\n\n\nOct 12, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nRéunion d’étape ANR HOTDOG au MIO\n\n\n\nprojet\n\nANR\n\nréunion\n\n\n\n\n\n\n\n\n\n\n\nSep 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNouvelle page personnelle\n\n\n\nsite-web\n\npersonnel\n\n\n\n\n\n\n\n\n\n\n\nSep 2, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nPublicatio dans Molecular Microbiology\n\n\n\nCongress\n\n\n\n\n\n\n\n\n\n\n\nJul 27, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nPublication arcicle dans BCM Biology\n\n\n\nocéanographie\n\nexpédition\n\narticle\n\n\n\n\n\n\n\n\n\n\n\nJul 13, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nParticipation au forum HP\n\n\n\nCongress\n\n\n\n\n\n\n\n\n\n\n\nJun 19, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nParticpation à l’OSM 2026\n\n\n\nCongress\n\n\n\n\n\n\n\n\n\n\n\nFeb 23, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nParticpation à l’OSM 2026\n\n\n\nPublication\n\n\n\n\n\n\n\n\n\n\n\nJan 8, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "blog/posts/2026-09-02-nouvelle-page-perso/index.html",
+    "href": "blog/posts/2026-09-02-nouvelle-page-perso/index.html",
+    "title": "Nouvelle page personnelle",
+    "section": "",
+    "text": "Voici le lien vers ma nouvelle page perso pour vous présenter mon travail. N’hésitez pas si vous avez des questions.\nhttps://mapagepeso.fr"
+  },
+  {
+    "objectID": "blog/posts/2026-02-23-OSM_2026/index.html",
+    "href": "blog/posts/2026-02-23-OSM_2026/index.html",
+    "title": "Particpation à l’OSM 2026",
+    "section": "",
+    "text": "Yesterday, I presented my poster about a review on pressure compensation for deep see sampling in #OSM2026 international congress at Glasgow #APERO, #HOTDOG, CNRS , ICMCB, #CNRSTerre_et_Univers"
+  },
+  {
+    "objectID": "blog/posts/2026-10-12-ANF-MetaBiodiv/index.html",
+    "href": "blog/posts/2026-10-12-ANF-MetaBiodiv/index.html",
+    "title": "4e édition de l’ANF MetaBiodiv à Fréjus",
+    "section": "",
+    "text": "Du 28/09 au 02/10 s’est déroulé la 4ème édition de #ANF_MetaBiodiv à Fréjus. Durant cette nouvelle session, nous avons mis l’accent sur le séquençage de 3ème génération. Beau moment de partage ! Merci à tous les participants et tous les intervenants !\nElsa-Marlène Mendes, Nicolas Henry, Charlotte Berthelier, Auguet Jean-Christophe, Lois Maignien, Fabrice Armougom\nCNRS, CNRS Provence et Corse, MARine Biodiversity Exploitation and Conservation (MARBEC), ABiMS, Mediterranean Institute of Oceanography (MIO), BEEP"
+  },
+  {
+    "objectID": "blog/posts/2026-07-13-article-BCM-Biology/index.html",
+    "href": "blog/posts/2026-07-13-article-BCM-Biology/index.html",
+    "title": "Publication arcicle dans BCM Biology",
+    "section": "",
+    "text": "I am very proud to announce the publication of the first article by Capucine LE CAM LIGIER the doctoral student we are supervising together with Laurie Casalot. Very nice Job!!! #ANR_APERO CNRS ANR (Agence nationale de la recherche) https://lnkd.in/eTkcMdUu\nhttps://link.springer.com/article/10.1186/s12915-026-02677-6"
+  },
+  {
+    "objectID": "blog/posts/2026-06-19-forum-HP/index.html",
+    "href": "blog/posts/2026-06-19-forum-HP/index.html",
+    "title": "Participation au forum HP",
+    "section": "",
+    "text": "Aujourd’hui, je présentais mon talk sur la compensation de pression lors du 15eme #ForumHP organisé par Réseau de Technologie des Hautes Pressions (RHP) – CNRS .\nC’est un travail réalisé en collaboration avec ICMCB (Samuel MARRE et Anaïs Cario ) et la #DTINSU\nEncore merci au COPIL pour cette opportunité.\n\nCNRS , Mediterranean Institute of Oceanography MIO"
+  },
+  {
+    "objectID": "blog/posts/2026-10-17-open-access-BCM-Biology/index.html",
+    "href": "blog/posts/2026-10-17-open-access-BCM-Biology/index.html",
+    "title": "Article BCM Biology — disponible en open access",
+    "section": "",
+    "text": "You can download now the formatted article. It is in open access!\nLien vers l’article"
+  },
+  {
+    "objectID": "blog/posts/2026-09-24-ANR-HOTDOG/index.html",
+    "href": "blog/posts/2026-09-24-ANR-HOTDOG/index.html",
+    "title": "Réunion d’étape ANR HOTDOG au MIO",
+    "section": "",
+    "text": "Du 22 au 23 septembre 2026, le Mediterranean Institute of Oceanography (MIO) a accueilli la troisième réunion d’étape de l’ANR HOTDOG (PI Samuel MARRE) qui regroupe trois laboratoires : l’ICMCB (Bordeaux), le BEEP (Brest) et MIO (Marseille). Ces journées ont été riches en restitution de résultats et de propositions de valorisation.\nCNRS, ANR (Agence nationale de la recherche), Aix-Marseille Université, ICMCB"
+  },
+  {
+    "objectID": "blog/posts/2026-07-27-article-molecular-microbiology/index.html",
+    "href": "blog/posts/2026-07-27-article-molecular-microbiology/index.html",
+    "title": "Publicatio dans Molecular Microbiology",
+    "section": "",
+    "text": "The second article from Capucine LE CAM LIGIER is now out https://lnkd.in/ebeS8-yC. This a team work with Gwenola SIMON, #CorinneVallette Charlotte Berthelier Elisa Lefeuvre. Don’t hesitate to read it. Laurie Casalot and me are very proud. This a big second part of her phD thesis\nMediterranean Institute of Oceanography MIO IRD CNRS Aix-Marseille Université Station Biologique de Roscoff\nhttps://onlinelibrary.wiley.com/doi/10.1111/mmi.70104"
+  },
+  {
+    "objectID": "blog/posts/2026-01-08-APERO-publication/index.html",
+    "href": "blog/posts/2026-01-08-APERO-publication/index.html",
+    "title": "Particpation à l’OSM 2026",
+    "section": "",
+    "text": "Parution dans Nature Geoscience de notre dernier article au sujet de l’ANR #APERO.\nCette article a été écrit par P. Le Coq, étudiante de thèse au laboratoire.\nhttps://www-nature-com.insu.bib.cnrs.fr/articles/s41561-025-01888-w\nhttps://communities.springernature.com/posts/distinct-contributions-of-suspended-and-sinking-prokaryotes-to-mesopelagic-carbon-budget"
+  },
+  {
+    "objectID": "publications/index.html",
+    "href": "publications/index.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Retrouvez ci-dessous une sélection de mes publications scientifiques. Vous pouvez également télécharger mon fichier BibTeX dans lequel vous retrouverez l’ensemble de mes publications.\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Titre\n      \n      \n        Auteurs\n      \n      \n        Année\n      \n      \n        Revue\n      \n      \n        Type\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nAnnée\n\n\n\nTitre\n\n\n\nAuteurs\n\n\n\nRevue\n\n\n\nType\n\n\n\n\n\n\n\n\n2027\n\n\nProtocol to Measure Oxygen Consumption Rates of Mesozooplankton under Simulated In Situ Hydrostatic Pressure\n\n\nJacob, É.M.A., Garel, M., Nerini, D., Couteyen Carpaye, M., Moreau, M., Feuerstein, J.-M. et al.\n\n\nSTAR Protocols\n\n\nArticle\n\n\n\n\n\n\n2026\n\n\nBacterial Composition of the Microbiome of Mesopelagic Fishes from the Northeast Atlantic\n\n\nLe Cam Ligier, C., Garel, M., Thibault, H., Guasco, S., Tamburini, C., Ménard, F., Cherel, Y., Casalot, L. and Martini, S.\n\n\nBMC Biology\n\n\nArticle\n\n\n\n\n\n\n2026\n\n\nA Spontaneous Mutation in tfoX Impairs Bioluminescence in Photobacterium kishitanii ANT-2200\n\n\nLe Cam Ligier, C., Simon, G., Berthelier, C., Valette, C., Lefeuvre, E., Garel, M. and Casalot, L.\n\n\nMolecular Microbiology\n\n\nArticle\n\n\n\n\n\n\n2026\n\n\nDistinct Contributions of Suspended and Sinking Prokaryotes to Mesopelagic Carbon Budget\n\n\nLe Coq, P., Christaki, U., Van Wambeke, F., Chevillon, E., Zakardjian, B., Garel, M. et al.\n\n\nNature Geoscience\n\n\nArticle\n\n\n\n\n\n\n2025\n\n\nAging of Tire Particles in Deep-Sea Conditions: Interactions between Hydrostatic Pressure, Prokaryotic Growth and Chemical Leaching\n\n\nSchmidt, N., Foscari Widmann Rezzonico, A., Herzke, D., Garel, M., Tamburini, C., Seiwert, B. et al.\n\n\nEnvironmental Science & Technology\n\n\nArticle\n\n\n\n\n\n\n2024\n\n\nA Novel Method to Sample Individual Marine Snow Particles for Downstream Molecular Analyses\n\n\nBaumas, C., Ababou, F.-E., Garel, M., Bizic, M., Ionescu, D., Puzenat, A. et al.\n\n\nLimnology and Oceanography Methods\n\n\nArticle\n\n\n\n\n\n\n2021\n\n\nContrasting Degradation Rates of Natural Dissolved Organic Carbon by Deep-Sea Prokaryotes under Stratified Water Masses and Deep-Water Convection Conditions in the NW Mediterranean Sea\n\n\nGarel, M., Panagiotopoulos, C., Boutrif, M., Repeta, D., Sempéré, R., Santinelli, C., Charrière, B., Nerini, D., Poggiale, J.-C. and Tamburini, C.\n\n\nMarine Chemistry\n\n\nArticle\n\n\n\n\n\n\n2021\n\n\nHydrothermal Plumes as Hotspots for Deep-Ocean Heterotrophic Microbial Biomass Production\n\n\nCathalot, C., Roussel, E.G., Perhirin, A., Creff, V., Donval, J.-P., Guyader, V. et al.\n\n\nNature Communications\n\n\nArticle\n\n\n\n\n\n\n2021\n\n\nMesopelagic Microbial Carbon Production Correlates with Diversity across Different Marine Particle Fractions\n\n\nBaumas, C.M.J., Le Moigne, F.A.C., Garel, M., Bhairy, N., Guasco, S., Riou, V., Armougom, F., Grossart, H.-P. and Tamburini, C.\n\n\nThe ISME Journal\n\n\nArticle\n\n\n\n\n\n\n2021\n\n\nIncreasing Hydrostatic Pressure Impacts the Prokaryotic Diversity during Emiliania huxleyi Aggregates Degradation\n\n\nTamburini, C., Garel, M., Barani, A., Boeuf, D., Bonin, P., Bhairy, N. et al.\n\n\nWater\n\n\nArticle\n\n\n\n\n\n\n2019\n\n\nPressure-Retaining Sampler and High-Pressure Systems to Study Deep-Sea Microbes Under In Situ Conditions\n\n\nGarel, M., Bonin, P., Martini, S., Guasco, S., Roumagnac, M., Bhairy, N., Armougom, F. and Tamburini, C.\n\n\nFrontiers in Microbiology\n\n\nArticle\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Marc Garel (PhD)",
+    "section": "",
+    "text": "Bienvenue sur mon site personnel. Je suis Marc Garel, Ingénieur de Recherche au CNRS au Mediterranean Institute of Oceanography (MIO), spécialisé en instrumentation et écologie microbienne des grands fonds. Mon travail se concentre sur l’étude des processus microbiens dans les environnements marins profonds (zones méso- et bathypélagique) et des sources hydrothermales, en combinant technologies instrumentales originales et analyses de biodiversité pour comprendre leur rôle dans les cycles biogéochimiques.\n\nDomaines d’expertise\n\nMicrobiologie Marine : culture sous haute pression, activités métaboliques (respiration, production, ectoenzymatique), FISH/CARD-FISH, microscopie à épifluorescence\nInstrumentation Haute Pression : préleveurs pressurisés (HPSU), bioréacteurs HP/HT, systèmes de compensation de pression\nBioinformatique : métabarcoding 16S (Illumina, PacBio, ONT), R/Python, pipeline nf-core/Ampliseq\nTerrain : campagnes océanographiques (+250 jours, 15 campagnes) ; sources hydrothermales terrestres\nManagement : responsable des plateformes mutualisées du MIO, coordination d’équipes techniques\n\n\n\nResponsabilités\n\nResponsable des plateformes mutualisées du MIO (depuis janvier 2024) : gestion des équipements, des ressources matérielles et de l’équipe technique, optimisation logistique et sécurité\nConseiller en radioprotection (depuis novembre 2014) : élaboration et mise en œuvre du plan de radioprotection du laboratoire, formation du personnel et suivi réglementaire\n\nN’hésitez pas à explorer mes travaux de recherche ou à lire mes derniers articles sur le blog."
+  },
+  {
+    "objectID": "portfolio/index.html",
+    "href": "portfolio/index.html",
+    "title": "Mon Portfolio",
+    "section": "",
+    "text": "Aperçu de mes projets récents dans lesquels je suis impliqué.\n\n\n\n\n\n\n\n\n\n\n\n\nITT\n\n\n\nmicrobiologie\n\nbiodiversité\n\ningénierie\n\n\n\nDéveloppement instrumentales pour la collecte d’échantillons profonds en conditions in situ de pression et température.\n\n\n\n\n\n\nJan 2, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nBIOBLUE\n\n\n\nmicrobiologie\n\nbiodiversité\n\ningénierie\n\n\n\nProduction of energy carriers by extremophilic bioelectrochemistry: from bioenergy to the blue economy.\n\n\n\n\n\n\nJan 2, 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\nAPERO\n\n\n\ninstrumentation\n\ningénierie\n\nadaptation\n\ncruise\n\n\n\nAssessing marine biogenic matter Production, Export and Remineralization: from the surface to the dark Ocean – APERO\n\n\n\n\n\n\nJan 2, 2023\n\n\n\n\n\n\n\n\n\n\n\n\n\nOCEAN ICU\n\n\n\ninstrumentation\n\ningénierie\n\n\n\nNew understanding of the biological carbon pump and its processes\n\n\n\n\n\n\nJan 2, 2023\n\n\n\n\n\n\n\n\n\n\n\nHOTDOG\n\n\n\ninstrumentation\n\ningénierie\n\nadaptation\n\n\n\nConception d’un capteur de pH résistant à 600 bars.\n\n\n\n\n\n\nJan 2, 2023\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "portfolio/projects/OCEAN_ICU/index.html",
@@ -140,10 +168,10 @@
     "text": "Oceab ICU (ANR, 2023-2027) : OceanICU is a five-year project that seeks to gain a new understanding of the biological carbon pump and its processes to provide fundamental knowledge and tools to help policy makers, regulators and Ocean industry—fishing and mining, along with the wider blue economy—manage and understand the impact of their actions on Ocean carbon.\n\n\nNotre implication\nMesure d’activités métaboliques micobienne en condition in situ.\nEstimation de la reminéralisation de matière organique pour le zooplancton durant la migration nycthémérale. Mise en place d’un protcol expérimentale.\n\n\nMéthodologie\n\nBouteille haute pression\nMesure Oxygène dissout\nTube saphir haute pression\n\n\n\nRésultats\nun article méthodologique soumis"
   },
   {
-    "objectID": "portfolio/index.html",
-    "href": "portfolio/index.html",
-    "title": "Mon Portfolio",
+    "objectID": "portfolio/projects/ITT/index.html",
+    "href": "portfolio/projects/ITT/index.html",
+    "title": "ITT",
     "section": "",
-    "text": "Aperçu de mes projets récents dans lesquels je suis impliqués.\n\n\n\n\n\n\n\n\n\n\n\n\nITT\n\n\n\nmicrobiologie\n\nbiodiversité\n\ningénierie\n\n\n\nDéveloppement instrumentales pour la collecte d’échantillons profonds en conditions in situ de pression et température.\n\n\n\n\n\n\nJan 2, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nBIOBLUE\n\n\n\nmicrobiologie\n\nbiodiversité\n\ningénierie\n\n\n\nProduction of energy carriers by extremophilic bioelectrochemistry: from bioenergy to the blue economy.\n\n\n\n\n\n\nJan 2, 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\nAPERO\n\n\n\ninstrumentation\n\ningénierie\n\nadaptation\n\ncruise\n\n\n\nAssessing marine biogenic matter Production, Export and Remineralization: from the surface to the dark Ocean – APERO\n\n\n\n\n\n\nJan 2, 2023\n\n\n\n\n\n\n\n\n\n\n\nHOTDOG\n\n\n\ninstrumentation\n\ningénierie\n\nadaptation\n\n\n\nConception d’un capteur de pH résistant à 600 bars.\n\n\n\n\n\n\nJan 2, 2023\n\n\n\n\n\n\n\n\n\n\n\n\n\nOCEAN ICU\n\n\n\ninstrumentation\n\ningénierie\n\n\n\nNew understanding of the biological carbon pump and its processes\n\n\n\n\n\n\nJan 2, 2023\n\n\n\n\n\n\nNo matching items"
+    "text": "Développement instrumentales pour la collecte et la mesure d’activités métabolique dans les conditions in situ de pression et température. Ce projet d’une durée de 2ans a été cofinancé par l’INSU, ICMCB et le défi MIO. Ce projet est une collaboration entre le MIO, l’ICMCB et la DT INSU."
   }
 ]
