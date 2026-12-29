@@ -1,0 +1,9 @@
+---
+title: "Nouvelle page personnelle"
+date: "2026-09-02"
+categories: [site-web, personnel]
+---
+
+Voici le lien vers ma nouvelle page perso pour vous présenter mon travail. N'hésitez pas si vous avez des questions.
+
+<https://mapagepeso.fr>

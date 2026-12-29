@@ -1,0 +1,9 @@
+---
+title: "Article BCM Biology — disponible en open access"
+date: "2026-10-17"
+categories: [article, open-access]
+---
+
+You can download now the formatted article. It is in open access!
+
+[Lien vers l'article](https://link.springer.com/article/10.1186/s12915-026-02677-6)

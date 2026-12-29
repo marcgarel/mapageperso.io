@@ -1,19 +1,5 @@
 [
   {
-    "listing": "/blog/index.html",
-    "items": [
-      "/blog/posts/2026-07-27-article-molecular-microbiology/index.html",
-      "/blog/posts/2026-07-13-article-BCM-Biology/index.html",
-      "/blog/posts/2026-06-19-forum-HP/index.html",
-      "/blog/posts/2026-02-23-OSM_2026/index.html",
-      "/blog/posts/2026-01-08-APERO-publication/index.html"
-    ]
-  },
-  {
-    "listing": "/publications/index.html",
-    "items": []
-  },
-  {
     "listing": "/portfolio/index.html",
     "items": [
       "/portfolio/projects/ITT/index.html",
@@ -21,6 +7,24 @@
       "/portfolio/projects/APERO/index.html",
       "/portfolio/projects/HOTDOG/index.html",
       "/portfolio/projects/OCEAN_ICU/index.html"
+    ]
+  },
+  {
+    "listing": "/publications/index.html",
+    "items": []
+  },
+  {
+    "listing": "/blog/index.html",
+    "items": [
+      "/blog/posts/2026-10-17-open-access-BCM-Biology/index.html",
+      "/blog/posts/2026-10-12-ANF-MetaBiodiv/index.html",
+      "/blog/posts/2026-09-24-ANR-HOTDOG/index.html",
+      "/blog/posts/2026-09-02-nouvelle-page-perso/index.html",
+      "/blog/posts/2026-07-27-article-molecular-microbiology/index.html",
+      "/blog/posts/2026-07-13-article-BCM-Biology/index.html",
+      "/blog/posts/2026-06-19-forum-HP/index.html",
+      "/blog/posts/2026-02-23-OSM_2026/index.html",
+      "/blog/posts/2026-01-08-APERO-publication/index.html"
     ]
   }
 ]
