@@ -16,14 +16,19 @@ about:
       href: https://www.linkedin.com/in/marcgarel/
 ---
 
-Bienvenue sur mon site personnel. Je suis Marc Garel, ingénieur de recherche au [CNRS](https://www.cnrs.fr/fr) spécialisé en instrumentation et écologie microbienne. Mon travail se concentre sur l'étude des processus microbiens dans les environnements marins (zone mésopélagique et bathypélagique) et des sources hydrotermales terrestres/marine, en utilisant des technologies origniales pour comprendre leur rôle dans les cycles biogéochimiques, les interactions microbiennes et leur biodiversitté.
+Bienvenue sur mon site personnel. Je suis **Marc Garel**, Ingénieur de Recherche au [CNRS](https://www.cnrs.fr/fr) au [Mediterranean Institute of Oceanography (MIO)](https://www.mio.osupytheas.fr/fr/), spécialisé en instrumentation et écologie microbienne des grands fonds. Mon travail se concentre sur l'étude des processus microbiens dans les environnements marins profonds (zones méso- et bathypélagique) et des sources hydrothermales, en combinant technologies instrumentales originales et analyses de biodiversité pour comprendre leur rôle dans les cycles biogéochimiques.
 
 ### Domaines d'expertise
 
--   **Ecologie Microbienne** : Diversité microbienne, analyse moléculaire et activités métaboliques
--   **Instrumentation** : Technologie Haute pression / simulation de conditions environnemetales.
--   **Travail de terrain :** Campagne océanographique (\> 250jrs) ; source hydrothermale terrestre
--   **Bioinformatique** : Analyse métabarcofing (technologie : MisSeq Ilumina séquençage pair-end, PaCBio, ONT) pour l'étude de la diversité des écosystèmes marins.
--   **Management de projets :** voir [Portolio](portfolio/index.qmd)
+-   **Microbiologie Marine** : culture sous haute pression, activités métaboliques (respiration, production, ectoenzymatique), FISH/CARD-FISH, microscopie à épifluorescence
+-   **Instrumentation Haute Pression** : préleveurs pressurisés (HPSU), bioréacteurs HP/HT, systèmes de compensation de pression
+-   **Bioinformatique** : métabarcoding 16S (Illumina, PacBio, ONT), R/Python, pipeline nf-core/Ampliseq
+-   **Terrain** : campagnes océanographiques (+250 jours, 15 campagnes) ; sources hydrothermales terrestres
+-   **Management** : responsable des plateformes mutualisées du MIO, coordination d'équipes techniques
+
+### Responsabilités
+
+- **Responsable des plateformes mutualisées du MIO** (depuis janvier 2024) : gestion des équipements, des ressources matérielles et de l'équipe technique, optimisation logistique et sécurité
+- **Conseiller en radioprotection** (depuis novembre 2014) : élaboration et mise en œuvre du plan de radioprotection du laboratoire, formation du personnel et suivi réglementaire
 
 N'hésitez pas à explorer mes [travaux de recherche](recherche.qmd) ou à lire mes derniers articles sur le [blog](blog/index.qmd).

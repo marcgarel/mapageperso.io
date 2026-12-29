@@ -4,16 +4,70 @@ listing:
   id: sample-listings
   contents: 
     - title: "Bacterial Composition of the Microbiome of Mesopelagic Fishes from the Northeast Atlantic"
-      author: "Le Cam Ligier, Capucine and Garel, Marc and Thibault, Hélène and Guasco, Sophie and Tamburini, Christian and Ménard, Frédéric and Cherel, Yves and Casalot, Laurie and Martini, Séverine}"
+      author: "Le Cam Ligier, C., Garel, M., Thibault, H., Guasco, S., Tamburini, C., Ménard, F., Cherel, Y., Casalot, L. and Martini, S."
       year: 2026
       journal: "BMC Biology"
       doi: "10.1186/s12915-026-02677-6"
       type: "Article"
+    - title: "A Spontaneous Mutation in tfoX Impairs Bioluminescence in Photobacterium kishitanii ANT-2200"
+      author: "Le Cam Ligier, C., Simon, G., Berthelier, C., Valette, C., Lefeuvre, E., Garel, M. and Casalot, L."
+      year: 2026
+      journal: "Molecular Microbiology"
+      doi: "10.1111/mmi.70104"
+      type: "Article"
+    - title: "Distinct Contributions of Suspended and Sinking Prokaryotes to Mesopelagic Carbon Budget"
+      author: "Le Coq, P., Christaki, U., Van Wambeke, F., Chevillon, E., Zakardjian, B., Garel, M. et al."
+      year: 2026
+      journal: "Nature Geoscience"
+      doi: "10.1038/s41561-025-01888-w"
+      type: "Article"
+    - title: "Protocol to Measure Oxygen Consumption Rates of Mesozooplankton under Simulated In Situ Hydrostatic Pressure"
+      author: "Jacob, É.M.A., Garel, M., Nerini, D., Couteyen Carpaye, M., Moreau, M., Feuerstein, J.-M. et al."
+      year: 2027
+      journal: "STAR Protocols"
+      doi: "10.1016/j.xpro.2026.105033"
+      type: "Article"
+    - title: "Aging of Tire Particles in Deep-Sea Conditions: Interactions between Hydrostatic Pressure, Prokaryotic Growth and Chemical Leaching"
+      author: "Schmidt, N., Foscari Widmann Rezzonico, A., Herzke, D., Garel, M., Tamburini, C., Seiwert, B. et al."
+      year: 2025
+      journal: "Environmental Science & Technology"
+      doi: "10.1021/acs.est.5c10705"
+      type: "Article"
     - title: "Contrasting Degradation Rates of Natural Dissolved Organic Carbon by Deep-Sea Prokaryotes under Stratified Water Masses and Deep-Water Convection Conditions in the NW Mediterranean Sea"
-      author: "Garel, Marc and Panagiotopoulos, Christos and Boutrif, Mehdi and Repeta, Daniel and Sempéré, Richard and Santinelli, Chiara and Charrière, Bruno and Nerini, David and Poggiale, Jean-Christophe and Tamburini, Christian,"
+      author: "Garel, M., Panagiotopoulos, C., Boutrif, M., Repeta, D., Sempéré, R., Santinelli, C., Charrière, B., Nerini, D., Poggiale, J.-C. and Tamburini, C."
       year: 2021
       journal: "Marine Chemistry"
       doi: "10.1016/j.marchem.2021.103932"
+      type: "Article"
+    - title: "Hydrothermal Plumes as Hotspots for Deep-Ocean Heterotrophic Microbial Biomass Production"
+      author: "Cathalot, C., Roussel, E.G., Perhirin, A., Creff, V., Donval, J.-P., Guyader, V. et al."
+      year: 2021
+      journal: "Nature Communications"
+      doi: "10.1038/s41467-021-26877-6"
+      type: "Article"
+    - title: "Mesopelagic Microbial Carbon Production Correlates with Diversity across Different Marine Particle Fractions"
+      author: "Baumas, C.M.J., Le Moigne, F.A.C., Garel, M., Bhairy, N., Guasco, S., Riou, V., Armougom, F., Grossart, H.-P. and Tamburini, C."
+      year: 2021
+      journal: "The ISME Journal"
+      doi: "10.1038/s41396-020-00880-z"
+      type: "Article"
+    - title: "Increasing Hydrostatic Pressure Impacts the Prokaryotic Diversity during Emiliania huxleyi Aggregates Degradation"
+      author: "Tamburini, C., Garel, M., Barani, A., Boeuf, D., Bonin, P., Bhairy, N. et al."
+      year: 2021
+      journal: "Water"
+      doi: "10.3390/w13192616"
+      type: "Article"
+    - title: "A Novel Method to Sample Individual Marine Snow Particles for Downstream Molecular Analyses"
+      author: "Baumas, C., Ababou, F.-E., Garel, M., Bizic, M., Ionescu, D., Puzenat, A. et al."
+      year: 2024
+      journal: "Limnology and Oceanography Methods"
+      doi: "10.1002/lom3.10590"
+      type: "Article"
+    - title: "Pressure-Retaining Sampler and High-Pressure Systems to Study Deep-Sea Microbes Under In Situ Conditions"
+      author: "Garel, M., Bonin, P., Martini, S., Guasco, S., Roumagnac, M., Bhairy, N., Armougom, F. and Tamburini, C."
+      year: 2019
+      journal: "Frontiers in Microbiology"
+      doi: "10.3389/fmicb.2019.00453"
       type: "Article"
   type: table
   sort: "year desc"
@@ -26,7 +80,7 @@ listing:
     type: "Type"
 ---
 
-Retrouvez ci-dessous quelques une de mes publications scientifiques. Vous pouvez également télécharger mon fichier [BibTeX](references.bib) dans lequel vous retouverez l'ensemble de mes publications.
+Retrouvez ci-dessous une sélection de mes publications scientifiques. Vous pouvez également télécharger mon fichier [BibTeX](references.bib) dans lequel vous retrouverez l'ensemble de mes publications.
 
 ::: {#sample-listings}
 :::
